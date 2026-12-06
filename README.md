@@ -1,31 +1,36 @@
 # ¡Hola! Soy Cristopher 👋
 
-**Software Engineering Student | Backend & Machine Learning Enthusiast**
+**Estudiante de Ingeniería de Sistemas e Informática en Universidad Continental | Backend · Data · AI Engineering Enthusiast**
 
-Estudiante de Ingeniería de Sistemas e Informática, apasionado por la programación, las bases de datos y el análisis de datos. Actualmente construyendo mis fundamentos técnicos para crear soluciones de software escalables y modelos predictivos.
+Estudiante de Ingeniería de Sistemas e Informática en la Universidad Continental, apasionado por construir soluciones backend sólidas y explorar el potencial de los datos y la inteligencia artificial.
 
 ---
 
 ## 🧑‍💻 Sobre mí
 
-- 🎓 Estudiante de Ingeniería de Sistemas e Informática.
-- 💡 Interesado en el **Desarrollo Backend** y **Machine Learning**.
+- 🎓 Estudiante de Ingeniería de Sistemas e Informática en **Universidad Continental**.
+- 💡 Interesado en **Backend**, **Datos** e **IA Aplicada**.
+- 🌱 Actualmente profundizando en **Machine Learning**, **Linux** y **AI Engineering**.
 - 📚 Aprendiendo de forma práctica construyendo proyectos reales.
-- 🎯 Buscando mi primera oportunidad de prácticas preprofesionales (internship).
+- 🎯 Abierto a oportunidades de **prácticas preprofesionales** en **Backend**, **Datos** o **IA Aplicada**.
 
 ---
 
-## 🛠️ Tecnologías conocidas
+## 🛠️ Stack Principal
+
+**Backend**
+
+`Python` · `FastAPI` · `APIs REST` · `JWT` · `Docker` · `Git`
+
+**Datos & IA**
+
+`SQL (PostgreSQL / MySQL)` · `Pandas` · `NumPy` · `RAG` · `Embeddings` · `ChromaDB / FAISS`
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,js,ts,html,css,react,spring,mysql,supabase,git,github,vscode,anaconda,postman,windows" />
+    <img src="https://skillicons.dev/icons?i=py,fastapi,docker,git,postgres,mysql" />
   </a>
 </p>
-
-**Áreas de enfoque**
-- Desarrollo Backend
-- Fundamentos de Machine Learning
 
 ---
 
@@ -33,19 +38,19 @@ Estudiante de Ingeniería de Sistemas e Informática, apasionado por la programa
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=sklearn,anaconda,ubuntu,fastapi,spring,docker" />
+    <img src="https://skillicons.dev/icons?i=arch,linux,sklearn,docker,fastapi" />
   </a>
 </p>
 
-- Desarrollo de APIs REST.
-- Consulta y modelado de bases de datos con SQL.
-- Librerías esenciales de ciencia de datos en Python (Pandas, Scikit-Learn).
+- Machine Learning (modelos, evaluación y buenas prácticas).
+- Linux como entorno principal de desarrollo (**Arch**).
+- AI Engineering: RAG, embeddings, bases vectoriales y aplicaciones con LLMs.
 
 ---
 
 ## 🎯 Objetivo profesional
 
-Busco activamente mi primera oportunidad de **prácticas preprofesionales (internship)** en Desarrollo Backend, Ciencia de Datos o Machine Learning, para aprender en un entorno real y aportar con compromiso.
+Estoy abierto a oportunidades de **prácticas preprofesionales** en **Backend**, **Datos** o **IA Aplicada**, donde pueda aportar con compromiso y seguir creciendo en un entorno real.
 
 ---
 
@@ -53,8 +58,9 @@ Busco activamente mi primera oportunidad de **prácticas preprofesionales (inter
 
 > Proyectos en desarrollo. Se irán actualizando conforme avance.
 
-- 🚧 **API REST con FastAPI + MySQL** — API backend con Python y base de datos relacional MySQL.
-- 🚧 **Modelo predictivo básico con Python** — Primer modelo de Machine Learning con Pandas y Scikit-Learn.
+- 🚧 **API REST con FastAPI + PostgreSQL/MySQL** — API backend con autenticación, buenas prácticas y base de datos relacional.
+- 🚧 **Proyecto de ML aplicado** — Modelo predictivo con Python, Pandas y Scikit-Learn.
+- 🚧 **App con RAG** — Búsqueda semántica con embeddings y base vectorial (ChromaDB / FAISS).
 
 ---
 
