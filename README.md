@@ -1,14 +1,14 @@
 # ¡Hola! Soy Cristopher 👋
 
-**Estudiante de Ingeniería de Sistemas e Informática en Universidad Continental | Backend · Data · AI Engineering Enthusiast**
+**Systems Engineering Student | Backend · Data · AI Engineering Enthusiast**
 
-Estudiante de Ingeniería de Sistemas e Informática en la Universidad Continental, apasionado por construir soluciones backend sólidas y explorar el potencial de los datos y la inteligencia artificial.
+Estudiante de Ingeniería de Sistemas e Informática, apasionado por construir soluciones backend sólidas y explorar el potencial de los datos y la inteligencia artificial.
 
 ---
 
 ## 🧑‍💻 Sobre mí
 
-- 🎓 Estudiante de Ingeniería de Sistemas e Informática en **Universidad Continental**.
+- 🎓 Estudiante de Ingeniería de Sistemas e Informática.
 - 💡 Interesado en **Backend**, **Datos** e **IA Aplicada**.
 - 🌱 Actualmente profundizando en **Machine Learning**, **Linux** y **AI Engineering**.
 - 📚 Aprendiendo de forma práctica construyendo proyectos reales.
